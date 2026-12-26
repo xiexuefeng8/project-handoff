@@ -27,14 +27,14 @@
 
 ## 使用许可
 
-本版本中 xiexuefeng8 的原创部分采用 [MITNC-1.1 + Commons Clause 1.0](LICENSE)，两项条款同时适用。符合许可条件的个人可免费自用，企业可免费用于内部工作。修改、分享时请保留完整许可和版权声明。
+本版本中 SnowPeakAILab 的原创部分采用 [MITNC-1.1 + Commons Clause 1.0](LICENSE)，两项条款同时适用。符合许可条件的个人可免费自用，企业可免费用于内部工作。修改、分享时请保留完整许可和版权声明。
 
 未经另行授权，不得直接转售本工具，也不得向第三方有偿提供价值全部或主要来自本工具功能的产品或服务。MITNC-1.1 对部分 AI 服务提供方及其使用方式另有限制。
 
-此前按 MIT 发布的[旧版](https://github.com/xiexuefeng8/project-handoff/tree/102dbd761051294858439dc8917aa3523ffeeaaa)仍适用原许可。
+此前按 MIT 发布的[旧版](https://github.com/SnowPeakAILab/project-handoff/tree/102dbd761051294858439dc8917aa3523ffeeaaa)仍适用原许可。
 
 ## 文档和反馈
 
 [使用说明](SKILL.md) · [交接包字段](references/packet.md) · [协作中途交接](references/collaboration.md)
 
-欢迎通过 [GitHub Issues](https://github.com/xiexuefeng8/project-handoff/issues) 反馈问题。请提供操作系统、Python 版本、复现步骤和脱敏后的现象。不要上传真实交接包、源码、密钥或完整日志。
+欢迎通过 [GitHub Issues](https://github.com/SnowPeakAILab/project-handoff/issues) 反馈问题。请提供操作系统、Python 版本、复现步骤和脱敏后的现象。不要上传真实交接包、源码、密钥或完整日志。
